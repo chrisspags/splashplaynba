@@ -3,14 +3,18 @@
   "builderVersion": "nfl-recap-core-v3",
   "season": 2026,
   "week": 13,
-  "builtAt": "2026-12-04T21:31:13.608Z",
+  "builtAt": "2026-12-04T21:31:29.004Z",
   "games": [
     {
-      "id": "2026_13_KC_LA",
+      "id": "401873096",
+      "eventId": "401873096",
       "home": "LAR",
       "away": "KC",
-      "date": "2026-12-03",
+      "date": "2026-12-04T01:15Z",
       "status": "final",
+      "statusText": "Final",
+      "homeScore": 10,
+      "awayScore": 17,
       "players": [
         {
           "id": "00-0038134",
@@ -1850,8 +1854,6 @@
       ],
       "pbpReady": true,
       "gameId": "2026_13_KC_LA",
-      "homeScore": 10,
-      "awayScore": 17,
       "boxReady": true,
       "snapsReady": true
     },
@@ -1968,8 +1970,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873097",
@@ -2084,8 +2085,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873098",
@@ -2200,8 +2200,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873099",
@@ -2316,8 +2315,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873100",
@@ -2432,8 +2430,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873101",
@@ -2548,8 +2545,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873102",
@@ -2664,8 +2660,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873103",
@@ -2780,8 +2775,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873104",
@@ -2896,8 +2890,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873105",
@@ -3012,8 +3005,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873106",
@@ -3128,8 +3120,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873107",
@@ -3244,8 +3235,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     },
     {
       "id": "401873108",
@@ -3360,8 +3350,7 @@
       ],
       "pbpReady": false,
       "boxReady": false,
-      "snapsReady": false,
-      "retained": true
+      "snapsReady": false
     }
   ],
   "extras": {
@@ -3416,28 +3405,30 @@
         "group": "pass",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.csv",
         "qualifiedSubset": false,
-        "status": "loaded",
+        "status": "retained",
         "rows": 0,
         "matched": 0,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0
+        "noId": 0,
+        "retainedPlayers": 0
       },
       "pfr_rec": {
         "provider": "pfr",
         "group": "rec",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
         "qualifiedSubset": false,
-        "status": "loaded",
+        "status": "retained",
         "rows": 0,
         "matched": 0,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0
+        "noId": 0,
+        "retainedPlayers": 0
       },
       "pfr_rush": {
         "provider": "pfr",
@@ -3471,75 +3462,67 @@
   },
   "sources": [
     {
-      "name": "pfr_pass",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.csv",
-      "checkedAt": "2026-12-04T21:31:02.724Z",
-      "durationMs": 294
-    },
-    {
-      "name": "rosters",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
-      "checkedAt": "2026-12-04T21:31:02.806Z",
-      "durationMs": 621
-    },
-    {
-      "name": "pfr_rec",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
-      "checkedAt": "2026-12-04T21:31:03.162Z",
-      "durationMs": 783
-    },
-    {
       "name": "snaps",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
-      "checkedAt": "2026-12-04T21:31:03.310Z",
-      "durationMs": 1099
+      "checkedAt": "2026-12-04T21:31:18.180Z",
+      "durationMs": 540
     },
     {
       "name": "stats",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-      "checkedAt": "2026-12-04T21:31:03.726Z",
-      "durationMs": 1923
+      "checkedAt": "2026-12-04T21:31:18.608Z",
+      "durationMs": 1546
     },
     {
-      "name": "pfr_rush",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
-      "checkedAt": "2026-12-04T21:31:04.402Z",
-      "durationMs": 1943
-    },
-    {
-      "name": "ngs_passing",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
-      "checkedAt": "2026-12-04T21:31:04.522Z",
-      "durationMs": 2462
+      "name": "rosters",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
+      "checkedAt": "2026-12-04T21:31:19.446Z",
+      "durationMs": 1724
     },
     {
       "name": "ngs_receiving",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.csv.gz",
-      "checkedAt": "2026-12-04T21:31:04.987Z",
-      "durationMs": 2822
+      "checkedAt": "2026-12-04T21:31:19.679Z",
+      "durationMs": 2419
     },
     {
-      "name": "pfr_def",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
-      "checkedAt": "2026-12-04T21:31:05.292Z",
-      "durationMs": 2842
+      "name": "ngs_passing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
+      "checkedAt": "2026-12-04T21:31:20.358Z",
+      "durationMs": 2642
     },
     {
       "name": "ngs_rushing",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
-      "checkedAt": "2026-12-04T21:31:05.348Z",
-      "durationMs": 2923
+      "checkedAt": "2026-12-04T21:31:20.563Z",
+      "durationMs": 2715
+    },
+    {
+      "name": "pfr_rush",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
+      "checkedAt": "2026-12-04T21:31:20.747Z",
+      "durationMs": 2838
+    },
+    {
+      "name": "pfr_def",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
+      "checkedAt": "2026-12-04T21:31:20.777Z",
+      "durationMs": 2902
     },
     {
       "name": "pbp",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "checkedAt": "2026-12-04T21:31:13.528Z",
-      "durationMs": 11100
+      "checkedAt": "2026-12-04T21:31:28.863Z",
+      "durationMs": 11005
     }
   ],
   "sourceErrors": [
     {
-      "source": "game status",
+      "source": "pfr_pass",
+      "message": "The operation was aborted due to timeout"
+    },
+    {
+      "source": "pfr_rec",
       "message": "The operation was aborted due to timeout"
     }
   ],
@@ -5190,6 +5173,6 @@
     "lookbackGames": 3,
     "minimumGames": 2
   },
-  "checkedAt": "2026-12-04T21:31:23.226Z",
-  "publishedAt": "2026-12-04T21:31:23.800Z"
+  "checkedAt": "2026-12-04T21:31:38.263Z",
+  "publishedAt": "2026-12-04T21:31:38.831Z"
 }
