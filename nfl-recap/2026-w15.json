@@ -3,7 +3,7 @@
   "builderVersion": "nfl-recap-core-v3",
   "season": 2026,
   "week": 15,
-  "builtAt": "2026-12-18T07:31:07.613Z",
+  "builtAt": "2026-12-18T07:31:21.266Z",
   "games": [
     {
       "id": "401873124",
@@ -3555,78 +3555,81 @@
         "group": "def",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
         "qualifiedSubset": false,
-        "status": "loaded",
+        "status": "retained",
         "rows": 0,
         "matched": 0,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0
+        "noId": 0,
+        "retainedPlayers": 0
       }
     }
   },
   "sources": [
     {
+      "name": "rosters",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
+      "checkedAt": "2026-12-18T07:31:09.620Z",
+      "durationMs": 638
+    },
+    {
       "name": "stats",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-      "checkedAt": "2026-12-18T07:30:54.351Z",
-      "durationMs": 1259
+      "checkedAt": "2026-12-18T07:31:10.103Z",
+      "durationMs": 1618
     },
     {
-      "name": "pfr_def",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
-      "checkedAt": "2026-12-18T07:30:55.311Z",
-      "durationMs": 1582
-    },
-    {
-      "name": "pfr_rush",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
-      "checkedAt": "2026-12-18T07:30:55.592Z",
-      "durationMs": 1633
-    },
-    {
-      "name": "pfr_rec",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
-      "checkedAt": "2026-12-18T07:30:55.653Z",
-      "durationMs": 1699
-    },
-    {
-      "name": "ngs_rushing",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
-      "checkedAt": "2026-12-18T07:30:55.734Z",
-      "durationMs": 1857
-    },
-    {
-      "name": "ngs_passing",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
-      "checkedAt": "2026-12-18T07:30:55.856Z",
-      "durationMs": 2048
-    },
-    {
-      "name": "pbp",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "checkedAt": "2026-12-18T07:31:07.333Z",
-      "durationMs": 13401
+      "name": "snaps",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
+      "checkedAt": "2026-12-18T07:31:10.880Z",
+      "durationMs": 1783
     },
     {
       "name": "ngs_receiving",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.csv.gz",
-      "checkedAt": "2026-12-18T07:31:07.390Z",
-      "durationMs": 13539
+      "checkedAt": "2026-12-18T07:31:11.122Z",
+      "durationMs": 2399
+    },
+    {
+      "name": "ngs_passing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
+      "checkedAt": "2026-12-18T07:31:11.720Z",
+      "durationMs": 2569
+    },
+    {
+      "name": "pfr_rush",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
+      "checkedAt": "2026-12-18T07:31:11.920Z",
+      "durationMs": 2617
+    },
+    {
+      "name": "ngs_rushing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
+      "checkedAt": "2026-12-18T07:31:12.002Z",
+      "durationMs": 2743
+    },
+    {
+      "name": "pfr_rec",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
+      "checkedAt": "2026-12-18T07:31:12.061Z",
+      "durationMs": 2763
+    },
+    {
+      "name": "pbp",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
+      "checkedAt": "2026-12-18T07:31:21.119Z",
+      "durationMs": 11879
     }
   ],
   "sourceErrors": [
     {
-      "source": "snaps",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "source": "rosters",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
       "source": "pfr_pass",
+      "message": "The operation was aborted due to timeout"
+    },
+    {
+      "source": "pfr_def",
       "message": "The operation was aborted due to timeout"
     }
   ],
@@ -4780,8 +4783,8 @@
           },
           "snapPct": {
             "current": null,
-            "baseline": null,
-            "games": 0,
+            "baseline": 0.7766666666666667,
+            "games": 3,
             "delta": null
           },
           "routes": {
@@ -4835,8 +4838,8 @@
           },
           "snapPct": {
             "current": null,
-            "baseline": null,
-            "games": 0,
+            "baseline": 0.24333333333333332,
+            "games": 3,
             "delta": null
           },
           "routes": {
@@ -4890,8 +4893,8 @@
           },
           "snapPct": {
             "current": null,
-            "baseline": null,
-            "games": 0,
+            "baseline": 0.5933333333333333,
+            "games": 3,
             "delta": null
           },
           "routes": {
@@ -4945,8 +4948,8 @@
           },
           "snapPct": {
             "current": null,
-            "baseline": null,
-            "games": 0,
+            "baseline": 0.6533333333333333,
+            "games": 3,
             "delta": null
           },
           "routes": {
@@ -5000,8 +5003,8 @@
           },
           "snapPct": {
             "current": null,
-            "baseline": null,
-            "games": 0,
+            "baseline": 0.5433333333333333,
+            "games": 3,
             "delta": null
           },
           "routes": {
@@ -5055,8 +5058,8 @@
           },
           "snapPct": {
             "current": null,
-            "baseline": null,
-            "games": 0,
+            "baseline": 0,
+            "games": 3,
             "delta": null
           },
           "routes": {
@@ -5088,6 +5091,6 @@
     "lookbackGames": 3,
     "minimumGames": 2
   },
-  "checkedAt": "2026-12-18T07:31:19.092Z",
-  "publishedAt": "2026-12-18T07:31:19.652Z"
+  "checkedAt": "2026-12-18T07:31:30.862Z",
+  "publishedAt": "2026-12-18T07:31:31.382Z"
 }
