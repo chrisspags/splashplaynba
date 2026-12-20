@@ -3,7 +3,7 @@
   "builderVersion": "nfl-recap-core-v3",
   "season": 2026,
   "week": 15,
-  "builtAt": "2026-12-20T21:01:09.982Z",
+  "builtAt": "2026-12-20T21:01:24.460Z",
   "games": [
     {
       "id": "401873124",
@@ -3300,7 +3300,32 @@
           "id": "pfr:WillBr06",
           "name": "Brayden Willis",
           "team": "SF",
-          "pos": "DEF"
+          "pos": "DEF",
+          "pfr": {
+            "def": {
+              "def_ints": 0,
+              "def_targets": 0,
+              "def_completions_allowed": 0,
+              "def_completion_pct": null,
+              "def_yards_allowed": null,
+              "def_yards_allowed_per_cmp": null,
+              "def_yards_allowed_per_tgt": null,
+              "def_receiving_td_allowed": null,
+              "def_passer_rating_allowed": null,
+              "def_adot": null,
+              "def_air_yards_completed": null,
+              "def_yards_after_catch": null,
+              "def_times_blitzed": 1,
+              "def_times_hurried": 0,
+              "def_times_hitqb": 0,
+              "def_sacks": 0,
+              "def_pressures": 0,
+              "def_tackles_combined": 0,
+              "def_missed_tackles": 0,
+              "def_missed_tackle_pct": null,
+              "via": "name"
+            }
+          }
         },
         {
           "id": "pfr:DuggJa00",
@@ -3333,6 +3358,10 @@
             }
           }
         }
+      ],
+      "retained": true,
+      "retainedSources": [
+        "nflverse box score"
       ]
     },
     {
@@ -5269,7 +5298,11 @@
       "pbpReady": true,
       "gameId": "2026_15_SEA_PHI",
       "boxReady": true,
-      "snapsReady": true
+      "snapsReady": true,
+      "retained": true,
+      "retainedSources": [
+        "nflverse box score"
+      ]
     },
     {
       "id": "401873126",
@@ -7113,7 +7146,11 @@
       "pbpReady": true,
       "gameId": "2026_15_CHI_BUF",
       "boxReady": true,
-      "snapsReady": true
+      "snapsReady": true,
+      "retained": true,
+      "retainedSources": [
+        "nflverse box score"
+      ]
     },
     {
       "id": "401873127",
@@ -7352,7 +7389,7 @@
       "away": "CIN",
       "date": "2026-12-20T18:00Z",
       "status": "live",
-      "statusText": "3:07 - 4th",
+      "statusText": "3:01 - 4th",
       "homeScore": 45,
       "awayScore": 20,
       "players": [],
@@ -7467,7 +7504,7 @@
       "away": "CLE",
       "date": "2026-12-20T18:00Z",
       "status": "live",
-      "statusText": "0:02 - 4th",
+      "statusText": "End of 4th",
       "homeScore": 21,
       "awayScore": 13,
       "players": [],
@@ -9241,15 +9278,14 @@
         "group": "rushing",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
         "qualifiedSubset": true,
-        "status": "retained",
+        "status": "loaded",
         "rows": 5,
         "matched": 5,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 5
+        "noId": 0
       },
       "pfr_pass": {
         "provider": "pfr",
@@ -9270,44 +9306,43 @@
         "group": "rec",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
         "qualifiedSubset": false,
-        "status": "retained",
+        "status": "loaded",
         "rows": 18,
         "matched": 18,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 18
+        "noId": 0
       },
       "pfr_rush": {
         "provider": "pfr",
         "group": "rush",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
         "qualifiedSubset": false,
-        "status": "retained",
+        "status": "loaded",
         "rows": 10,
         "matched": 10,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 10
+        "noId": 0
       },
       "pfr_def": {
         "provider": "pfr",
         "group": "def",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
         "qualifiedSubset": false,
-        "status": "loaded",
+        "status": "retained",
         "rows": 36,
-        "matched": 35,
+        "matched": 36,
         "unmatched": 0,
-        "ambiguous": 1,
+        "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0
+        "noId": 0,
+        "retainedPlayers": 37
       }
     }
   },
@@ -9315,61 +9350,63 @@
     {
       "name": "snaps",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
-      "checkedAt": "2026-12-20T21:00:58.156Z",
-      "durationMs": 541
-    },
-    {
-      "name": "ngs_passing",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
-      "checkedAt": "2026-12-20T21:00:58.498Z",
-      "durationMs": 761
-    },
-    {
-      "name": "rosters",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
-      "checkedAt": "2026-12-20T21:00:58.736Z",
-      "durationMs": 1042
+      "checkedAt": "2026-12-20T21:01:13.540Z",
+      "durationMs": 676
     },
     {
       "name": "pfr_pass",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.csv",
-      "checkedAt": "2026-12-20T21:00:58.997Z",
-      "durationMs": 1115
+      "checkedAt": "2026-12-20T21:01:13.845Z",
+      "durationMs": 676
     },
     {
-      "name": "pfr_def",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
-      "checkedAt": "2026-12-20T21:00:59.094Z",
-      "durationMs": 1360
+      "name": "pfr_rec",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
+      "checkedAt": "2026-12-20T21:01:13.902Z",
+      "durationMs": 796
     },
     {
-      "name": "stats",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-      "checkedAt": "2026-12-20T21:00:59.461Z",
-      "durationMs": 2448
+      "name": "rosters",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv.gz",
+      "checkedAt": "2026-12-20T21:01:14.069Z",
+      "durationMs": 1147
+    },
+    {
+      "name": "ngs_rushing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
+      "checkedAt": "2026-12-20T21:01:14.382Z",
+      "durationMs": 1463
+    },
+    {
+      "name": "pfr_rush",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
+      "checkedAt": "2026-12-20T21:01:14.700Z",
+      "durationMs": 1521
+    },
+    {
+      "name": "ngs_passing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
+      "checkedAt": "2026-12-20T21:01:14.858Z",
+      "durationMs": 1839
     },
     {
       "name": "pbp",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "checkedAt": "2026-12-20T21:01:09.460Z",
-      "durationMs": 11587
+      "checkedAt": "2026-12-20T21:01:23.579Z",
+      "durationMs": 10454
     }
   ],
   "sourceErrors": [
+    {
+      "source": "stats",
+      "message": "The operation was aborted due to timeout"
+    },
     {
       "source": "ngs_receiving",
       "message": "The operation was aborted due to timeout"
     },
     {
-      "source": "ngs_rushing",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "source": "pfr_rec",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "source": "pfr_rush",
+      "source": "pfr_def",
       "message": "The operation was aborted due to timeout"
     }
   ],
@@ -9380,33 +9417,33 @@
         "metrics": {
           "plays": {
             "current": 68,
-            "baseline": 61.333333333333336,
-            "games": 3,
-            "delta": 6.666666666666664
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "proe": {
             "current": 0.0746958747451358,
-            "baseline": 0.050293797459853906,
-            "games": 3,
-            "delta": 0.02440207728528189
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "epa": {
             "current": 0.11739085171688614,
-            "baseline": 0.14396198379934555,
-            "games": 3,
-            "delta": -0.02657113208245941
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "dbEpa": {
             "current": 0.24980199843592854,
-            "baseline": 0.23371908989447707,
-            "games": 3,
-            "delta": 0.016082908541451474
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "rushEpa": {
             "current": -0.005963981352238015,
-            "baseline": 0.015892183661708952,
-            "games": 3,
-            "delta": -0.021856165013946965
+            "baseline": null,
+            "games": 0,
+            "delta": null
           }
         }
       },
@@ -9415,33 +9452,33 @@
         "metrics": {
           "plays": {
             "current": 64,
-            "baseline": 57.333333333333336,
-            "games": 3,
-            "delta": 6.666666666666664
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "proe": {
             "current": 0.08463170006871223,
-            "baseline": -0.051884835111159905,
-            "games": 3,
-            "delta": 0.13651653517987214
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "epa": {
             "current": -0.18516460006070445,
-            "baseline": -0.005000365750807627,
-            "games": 3,
-            "delta": -0.18016423430989684
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "dbEpa": {
             "current": -0.13907966018329873,
-            "baseline": 0.05224673188959298,
-            "games": 3,
-            "delta": -0.1913263920728917
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "rushEpa": {
             "current": -0.28420977720301277,
-            "baseline": -0.022203147990541544,
-            "games": 3,
-            "delta": -0.2620066292124712
+            "baseline": null,
+            "games": 0,
+            "delta": null
           }
         }
       },
@@ -9450,33 +9487,33 @@
         "metrics": {
           "plays": {
             "current": 56,
-            "baseline": 56,
-            "games": 3,
-            "delta": 0
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "proe": {
             "current": 0.017965740258140222,
-            "baseline": -0.11947508329655802,
-            "games": 3,
-            "delta": 0.13744082355469825
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "epa": {
             "current": 0.18814336777081087,
-            "baseline": 0.13218482619039706,
-            "games": 3,
-            "delta": 0.0559585415804138
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "dbEpa": {
             "current": 0.2826497686764714,
-            "baseline": 0.3383561287398986,
-            "games": 3,
-            "delta": -0.05570636006342722
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "rushEpa": {
             "current": 0.0790975205719717,
-            "baseline": 0.0017313735223583478,
-            "games": 3,
-            "delta": 0.07736614704961335
+            "baseline": null,
+            "games": 0,
+            "delta": null
           }
         }
       },
@@ -9485,33 +9522,33 @@
         "metrics": {
           "plays": {
             "current": 58,
-            "baseline": 50,
-            "games": 3,
-            "delta": 8
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "proe": {
             "current": -0.07882588382424979,
-            "baseline": 0.0035574807164418984,
-            "games": 3,
-            "delta": -0.08238336454069169
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "epa": {
             "current": 0.0887314885888327,
-            "baseline": -0.0681569853569049,
-            "games": 3,
-            "delta": 0.1568884739457376
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "dbEpa": {
             "current": 0.32238275519296455,
-            "baseline": -0.05386814179173018,
-            "games": 3,
-            "delta": 0.3762508969846947
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "rushEpa": {
             "current": -0.012878173131053853,
-            "baseline": -0.1002706003287247,
-            "games": 3,
-            "delta": 0.08739242719767085
+            "baseline": null,
+            "games": 0,
+            "delta": null
           }
         }
       },
@@ -9520,33 +9557,33 @@
         "metrics": {
           "plays": {
             "current": 64,
-            "baseline": 62,
-            "games": 3,
-            "delta": 2
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "proe": {
             "current": 0.02251701010391116,
-            "baseline": 0.0037851054304516053,
-            "games": 3,
-            "delta": 0.018731904673459556
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "epa": {
             "current": 0.23509543713984712,
-            "baseline": 0.07546869246620304,
-            "games": 3,
-            "delta": 0.15962674467364407
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "dbEpa": {
             "current": 0.29495442467952376,
-            "baseline": 0.08767352495640184,
-            "games": 3,
-            "delta": 0.20728089972312191
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "rushEpa": {
             "current": 0.2554035195712276,
-            "baseline": 0.07740697314768295,
-            "games": 3,
-            "delta": 0.17799654642354462
+            "baseline": null,
+            "games": 0,
+            "delta": null
           }
         }
       },
@@ -9555,33 +9592,33 @@
         "metrics": {
           "plays": {
             "current": 60,
-            "baseline": 61.666666666666664,
-            "games": 3,
-            "delta": -1.6666666666666643
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "proe": {
             "current": 0.010740638462205727,
-            "baseline": -0.047884418587567645,
-            "games": 3,
-            "delta": 0.058625057049773374
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "epa": {
             "current": 0.24720315265406403,
-            "baseline": 0.07049165592671779,
-            "games": 3,
-            "delta": 0.17671149672734626
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "dbEpa": {
             "current": 0.423281057661913,
-            "baseline": 0.09939251939443398,
-            "games": 3,
-            "delta": 0.323888538267479
+            "baseline": null,
+            "games": 0,
+            "delta": null
           },
           "rushEpa": {
             "current": 0.08210201141840313,
-            "baseline": 0.03574737668972174,
-            "games": 3,
-            "delta": 0.04635463472868139
+            "baseline": null,
+            "games": 0,
+            "delta": null
           }
         }
       },
@@ -9590,32 +9627,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 58,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.058154240260201114,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.08183158258225025,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.15782425613081538,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.09552192780637947,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9625,32 +9662,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 55,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.017569993838823173,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.03077607161478939,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.04671850833486177,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.18158944738577779,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9660,32 +9697,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 57.666666666666664,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.02350311009720943,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.0198665011133503,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.024478824931368343,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.026588076400640977,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9695,32 +9732,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 51.333333333333336,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.14762126287811794,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.11556862566596633,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.0814648673278716,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.2698617719644561,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9730,32 +9767,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 61.666666666666664,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.0358099046957774,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.05485178493793342,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.005699061990840758,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.09803913773944894,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9765,32 +9802,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 61,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.00011143867112697258,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.22990469807401462,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.24232334379444312,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.24340242303906057,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9800,32 +9837,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 62,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.019962428400174936,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.09289985363199443,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.19585526066502726,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.024487677415401157,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9835,32 +9872,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 55.666666666666664,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.012261819805755992,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.013439103403208188,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.00801325865907894,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.023040204583201787,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9870,32 +9907,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 61.666666666666664,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.0970771573215164,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.048315698793417516,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.0014907179535002164,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.04190748985524961,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9905,32 +9942,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 67.66666666666667,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.06342748883661385,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.0762917980682248,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.2176209222452696,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.05042768015851937,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9940,32 +9977,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 60.333333333333336,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.0021290848147259753,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.0265921885966383,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.013055333614979051,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.06516817583892526,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -9975,32 +10012,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 70.66666666666667,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.05909402749576464,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.007967846577986805,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.08055272052945156,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.09483928912064861,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10010,32 +10047,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 62.333333333333336,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.05628443477384682,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.12701400633208146,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.1198051303963501,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.12015890086777485,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10045,32 +10082,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 54.333333333333336,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.0465628930893222,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.06531195181051001,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.13245694427216603,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.006920905844785813,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10080,32 +10117,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 64,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.06722437724176082,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.008129943587790048,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.04268528655111207,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.06603119020327598,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10115,32 +10152,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 68.33333333333333,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.02225066502337854,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.08394886070149149,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.13300079041460303,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.13735715555042738,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10150,32 +10187,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 59.666666666666664,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.08247341449108843,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.020608352412784626,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.13087904203070047,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.035186912067023186,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10185,32 +10222,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 61,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.12910193411767507,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.07931107395086519,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.1377007751831446,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.03229533543941678,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10220,32 +10257,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 62,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.00963277562869034,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.1577942171214036,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.32707009721265257,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.0292123310734702,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10255,32 +10292,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 59.333333333333336,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.11125949744212889,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.06380370618946651,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": -0.13027443825159077,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.03652223275400934,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10290,32 +10327,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 65,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.009403770780464749,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.035764543786529886,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.05133013872594063,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.09255709775920574,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10325,32 +10362,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 65.33333333333333,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.08271002357769193,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": -0.054737540635385745,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.008988079053265386,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.10159990660952727,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10360,32 +10397,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 64,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.011843150615611394,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.09251035773395955,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.14514625611370155,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.018307087728350203,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10395,32 +10432,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 63,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": 0.06659090098375643,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.024422883517594945,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.06583528048649966,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": -0.04564150127496256,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10430,32 +10467,32 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 56.333333333333336,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
             "current": null,
-            "baseline": -0.010598185917934018,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "epa": {
             "current": null,
-            "baseline": 0.0008252205743432828,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "dbEpa": {
             "current": null,
-            "baseline": 0.029051843419586176,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "rushEpa": {
             "current": null,
-            "baseline": 0.02201758084548067,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
         }
@@ -10465,2345 +10502,41 @@
         "metrics": {
           "plays": {
             "current": null,
-            "baseline": 58.666666666666664,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
           "proe": {
-            "current": null,
-            "baseline": 0.023342529086753574,
-            "games": 3,
-            "delta": null
-          },
-          "epa": {
-            "current": null,
-            "baseline": 0.016524393032383202,
-            "games": 3,
-            "delta": null
-          },
-          "dbEpa": {
-            "current": null,
-            "baseline": 0.061093101606192364,
-            "games": 3,
-            "delta": null
-          },
-          "rushEpa": {
-            "current": null,
-            "baseline": -0.01968596699487773,
-            "games": 3,
-            "delta": null
-          }
-        }
-      }
-    ],
-    "players": [
-      {
-        "id": "00-0041483",
-        "name": "Eli Stowers",
-        "team": "PHI",
-        "pos": "TE",
-        "games": 2,
-        "weeks": [
-          14,
-          13
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.19230769230769232,
-            "baseline": 0.11538461538461539,
-            "games": 2,
-            "delta": 0.07692307692307693
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.82,
-            "baseline": 0.3,
-            "games": 2,
-            "delta": 0.52
-          },
-          "routes": {
-            "current": null,
-            "baseline": 10,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 2,
-            "baseline": 0,
-            "games": 2,
-            "delta": 2
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 5.2
-      },
-      {
-        "id": "00-0041525",
-        "name": "Chris Bell",
-        "team": "MIA",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.3333333333333333,
-            "baseline": 0.15352099591230026,
-            "games": 3,
-            "delta": 0.17981233742103306
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.04814814814814814,
-            "games": 3,
-            "delta": -0.04814814814814814
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.7666666666666666,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 31,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Increased",
-        "pattern": "Two games",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 3.596246748420661
-      },
-      {
-        "id": "00-0039915",
-        "name": "Ladd McConkey",
-        "team": "LAC",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.09523809523809523,
-            "baseline": 0.2711111111111111,
-            "games": 3,
-            "delta": -0.17587301587301585
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.86,
-            "baseline": 0.7766666666666667,
-            "games": 3,
-            "delta": 0.08333333333333326
-          },
-          "routes": {
-            "current": null,
-            "baseline": 30,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 1,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 3.517460317460317
-      },
-      {
-        "id": "00-0030061",
-        "name": "Zach Ertz",
-        "team": "PHI",
-        "pos": "TE",
-        "games": 2,
-        "weeks": [
-          14,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.07692307692307693,
-            "baseline": 0.11538461538461539,
-            "games": 2,
-            "delta": -0.038461538461538464
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.06,
-            "baseline": 0.405,
-            "games": 2,
-            "delta": -0.34500000000000003
-          },
-          "routes": {
-            "current": null,
-            "baseline": 14.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0.5,
-            "games": 2,
-            "delta": 0.5
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 3.45
-      },
-      {
-        "id": "00-0040142",
-        "name": "Kaleb Johnson",
-        "team": "GB",
-        "pos": "RB",
-        "games": 2,
-        "weeks": [
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.0625,
-            "baseline": 0.034482758620689655,
-            "games": 2,
-            "delta": 0.028017241379310345
-          },
-          "carryShare": {
-            "current": 0.05128205128205128,
-            "baseline": 0.38186813186813184,
-            "games": 2,
-            "delta": -0.3305860805860806
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.31,
-            "games": 2,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 5.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0,
-            "games": 2,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 3,
-            "games": 2,
-            "delta": null
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "Two games",
-        "driver": "carryShare",
-        "tds": 0,
-        "magnitude": 3.3058608058608057
-      },
-      {
-        "id": "00-0039874",
-        "name": "Jaylen Wright",
-        "team": "MIA",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0,
-            "baseline": 0.0774526198439242,
-            "games": 3,
-            "delta": -0.0774526198439242
-          },
-          "carryShare": {
-            "current": 0.5238095238095238,
-            "baseline": 0.2058201058201058,
-            "games": 3,
-            "delta": 0.31798941798941804
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.2866666666666667,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 7.666666666666667,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "carryShare",
-        "tds": 0,
-        "magnitude": 3.1798941798941804
-      },
-      {
-        "id": "00-0038573",
-        "name": "Derius Davis",
-        "team": "LAC",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          12,
-          11
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.11904761904761904,
-            "baseline": 0.013333333333333334,
-            "games": 3,
-            "delta": 0.1057142857142857
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.010101010101010102,
-            "games": 3,
-            "delta": -0.010101010101010102
-          },
-          "snapPct": {
-            "current": 0.54,
-            "baseline": 0.24333333333333332,
-            "games": 3,
-            "delta": 0.29666666666666675
-          },
-          "routes": {
-            "current": null,
-            "baseline": null,
-            "games": 1,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0,
-            "games": 3,
-            "delta": 1
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "Two games",
-        "driver": "snapPct",
-        "tds": 1,
-        "magnitude": 2.9666666666666672
-      },
-      {
-        "id": "00-0033908",
-        "name": "Cooper Kupp",
-        "team": "SEA",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.25,
-            "baseline": 0.1126293297345929,
-            "games": 3,
-            "delta": 0.1373706702654071
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.53,
-            "baseline": 0.5499999999999999,
-            "games": 3,
-            "delta": -0.019999999999999907
-          },
-          "routes": {
-            "current": null,
-            "baseline": 16.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 2,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": 1.3333333333333335
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 2.747413405308142
-      },
-      {
-        "id": "00-0039901",
-        "name": "Keon Coleman",
-        "team": "BUF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          12,
-          11
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.2222222222222222,
-            "baseline": 0.08737373737373737,
-            "games": 3,
-            "delta": 0.13484848484848483
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.87,
-            "baseline": 0.6933333333333334,
-            "games": 3,
-            "delta": 0.17666666666666664
-          },
-          "routes": {
-            "current": null,
-            "baseline": 24.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0,
-            "games": 3,
-            "delta": 1
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 2.6969696969696964
-      },
-      {
-        "id": "00-0037545",
-        "name": "Rashid Shaheed",
-        "team": "SEA",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0,
-            "baseline": 0.12589968511021143,
-            "games": 3,
-            "delta": -0.12589968511021143
-          },
-          "carryShare": {
-            "current": 0.037037037037037035,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0.037037037037037035
-          },
-          "snapPct": {
-            "current": 0.62,
-            "baseline": 0.6066666666666666,
-            "games": 3,
-            "delta": 0.01333333333333342
-          },
-          "routes": {
-            "current": null,
-            "baseline": 18.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": -0.6666666666666666
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 2.5179937022042287
-      },
-      {
-        "id": "00-0036980",
-        "name": "Elijah Moore",
-        "team": "PHI",
-        "pos": "WR",
-        "games": 2,
-        "weeks": [
-          14,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.07692307692307693,
-            "baseline": 0.08333333333333333,
-            "games": 2,
-            "delta": -0.006410256410256401
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.03333333333333333,
-            "games": 2,
-            "delta": -0.03333333333333333
-          },
-          "snapPct": {
-            "current": 0.6,
-            "baseline": 0.355,
-            "games": 2,
-            "delta": 0.245
-          },
-          "routes": {
-            "current": null,
-            "baseline": 14,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 2.4499999999999997
-      },
-      {
-        "id": "00-0041523",
-        "name": "Caleb Douglas",
-        "team": "MIA",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.08333333333333333,
-            "baseline": 0.19614455592716462,
-            "games": 3,
-            "delta": -0.11281122259383129
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.6966666666666667,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 26.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 1,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "Two games",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 2.256224451876626
-      },
-      {
-        "id": "00-0038124",
-        "name": "Christian Watson",
-        "team": "GB",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.34375,
-            "baseline": 0.2311986863711002,
-            "games": 3,
-            "delta": 0.11255131362889981
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.7399999999999999,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 23.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 1,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Increased",
-        "pattern": "Two games",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 2.251026272577996
-      },
-      {
-        "id": "00-0037252",
-        "name": "Greg Dulcich",
-        "team": "MIA",
-        "pos": "TE",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.25,
-            "baseline": 0.1383872166480862,
-            "games": 3,
-            "delta": 0.1116127833519138
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.6200000000000001,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 26.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 1,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 2.2322556670382756
-      },
-      {
-        "id": "pfr:CalcGr00",
-        "name": "Grant Calcaterra",
-        "team": "PHI",
-        "pos": "TE",
-        "games": 2,
-        "weeks": [
-          14,
-          13
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": null,
-            "baseline": 0.019230769230769232,
-            "games": 2,
-            "delta": null
-          },
-          "carryShare": {
-            "current": null,
-            "baseline": 0,
-            "games": 2,
-            "delta": null
-          },
-          "snapPct": {
-            "current": 0.11,
-            "baseline": 0.3,
-            "games": 2,
-            "delta": -0.19
-          },
-          "routes": {
-            "current": null,
-            "baseline": 4,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0,
-            "games": 2,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 2,
-            "delta": null
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": null,
-        "magnitude": 1.9
-      },
-      {
-        "id": "00-0040009",
-        "name": "Savion Williams",
-        "team": "GB",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.1875,
-            "baseline": 0.09359605911330049,
-            "games": 3,
-            "delta": 0.09390394088669951
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.0989010989010989,
-            "games": 3,
-            "delta": -0.0989010989010989
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.6566666666666666,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 22,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.8780788177339902
-      },
-      {
-        "id": "00-0038046",
-        "name": "Charlie Kolar",
-        "team": "LAC",
-        "pos": "TE",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.14285714285714285,
-            "baseline": 0.050123456790123457,
-            "games": 3,
-            "delta": 0.0927336860670194
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.55,
-            "baseline": 0.5933333333333333,
-            "games": 3,
-            "delta": -0.043333333333333224
-          },
-          "routes": {
-            "current": null,
-            "baseline": 11.333333333333334,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0,
-            "games": 3,
-            "delta": 1
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 1.8546737213403879
-      },
-      {
-        "id": "00-0031408",
-        "name": "Mike Evans",
-        "team": "SF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.21212121212121213,
-            "baseline": 0.1738335738335738,
-            "games": 3,
-            "delta": 0.038287638287638315
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.5,
-            "baseline": 0.67,
-            "games": 3,
-            "delta": -0.17000000000000004
-          },
-          "routes": {
-            "current": null,
-            "baseline": 25,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 1.3333333333333333,
-            "games": 3,
-            "delta": -1.3333333333333333
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 1.7000000000000004
-      },
-      {
-        "id": "00-0038679",
-        "name": "Tyrell Shavers",
-        "team": "BUF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0,
-            "baseline": 0.042359074617139135,
-            "games": 3,
-            "delta": -0.042359074617139135
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.26,
-            "baseline": 0.43,
-            "games": 3,
-            "delta": -0.16999999999999998
-          },
-          "routes": {
-            "current": null,
-            "baseline": 11.333333333333334,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": -0.3333333333333333
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "Two games",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 1.6999999999999997
-      },
-      {
-        "id": "00-0040666",
-        "name": "Omarion Hampton",
-        "team": "LAC",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.11904761904761904,
-            "baseline": 0.035555555555555556,
-            "games": 3,
-            "delta": 0.08349206349206348
-          },
-          "carryShare": {
-            "current": 0.75,
-            "baseline": 0.6697746697746698,
-            "games": 3,
-            "delta": 0.08022533022533018
-          },
-          "snapPct": {
-            "current": 0.8,
-            "baseline": 0.6533333333333333,
-            "games": 3,
-            "delta": 0.14666666666666672
-          },
-          "routes": {
-            "current": null,
-            "baseline": 12.666666666666666,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 3,
-            "baseline": 4.333333333333333,
-            "games": 3,
-            "delta": -1.333333333333333
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.6698412698412695
-      },
-      {
-        "id": "00-0036912",
-        "name": "DeVonta Smith",
-        "team": "PHI",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.2692307692307692,
-            "baseline": 0.3094017094017094,
-            "games": 3,
-            "delta": -0.040170940170940195
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.95,
-            "baseline": 0.7866666666666666,
-            "games": 3,
-            "delta": 0.16333333333333333
-          },
-          "routes": {
-            "current": null,
-            "baseline": 26,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": -0.6666666666666666
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 1,
-        "magnitude": 1.6333333333333333
-      },
-      {
-        "id": "00-0037261",
-        "name": "Khalil Shakir",
-        "team": "BUF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.18518518518518517,
-            "baseline": 0.266177908113392,
-            "games": 3,
-            "delta": -0.0809927229282068
-          },
-          "carryShare": {
-            "current": 0.034482758620689655,
-            "baseline": 0.011904761904761904,
-            "games": 3,
-            "delta": 0.02257799671592775
-          },
-          "snapPct": {
-            "current": 0.57,
-            "baseline": 0.7133333333333334,
-            "games": 3,
-            "delta": -0.14333333333333342
-          },
-          "routes": {
-            "current": null,
-            "baseline": 28,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": 0.33333333333333337
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 1.6198544585641361
-      },
-      {
-        "id": "00-0038797",
-        "name": "Emanuel Wilson",
-        "team": "SEA",
-        "pos": "RB",
-        "games": 2,
-        "weeks": [
-          14,
-          13
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.14285714285714285,
-            "baseline": 0.06477732793522267,
-            "games": 2,
-            "delta": 0.07807981492192018
-          },
-          "carryShare": {
-            "current": 0.3333333333333333,
-            "baseline": 0.33739837398373984,
-            "games": 2,
-            "delta": -0.004065040650406526
-          },
-          "snapPct": {
-            "current": 0.45,
-            "baseline": 0.29500000000000004,
-            "games": 2,
-            "delta": 0.15499999999999997
-          },
-          "routes": {
-            "current": null,
-            "baseline": 3.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 2,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 3,
-            "baseline": 1,
-            "games": 2,
-            "delta": 2
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.5615962984384035
-      },
-      {
-        "id": "00-0039165",
-        "name": "Zach Charbonnet",
-        "team": "SEA",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.07142857142857142,
-            "baseline": 0.12803643724696356,
-            "games": 3,
-            "delta": -0.05660786581839214
-          },
-          "carryShare": {
-            "current": 0.5555555555555556,
-            "baseline": 0.5869918699186992,
-            "games": 3,
-            "delta": -0.03143631436314365
-          },
-          "snapPct": {
-            "current": 0.48,
-            "baseline": 0.6299999999999999,
-            "games": 3,
-            "delta": -0.1499999999999999
-          },
-          "routes": {
-            "current": null,
-            "baseline": 12,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": -0.3333333333333333
-          },
-          "rzRu": {
-            "current": 2,
-            "baseline": 7,
-            "games": 3,
-            "delta": -5
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 1.4999999999999991
-      },
-      {
-        "id": "00-0035719",
-        "name": "Deebo Samuel Sr.",
-        "team": "SF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          12,
-          11
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.15151515151515152,
-            "baseline": 0.2262379595712929,
-            "games": 3,
-            "delta": -0.07472280805614137
-          },
-          "carryShare": {
-            "current": 0.02857142857142857,
-            "baseline": 0.09881172839506173,
-            "games": 3,
-            "delta": -0.07024029982363317
-          },
-          "snapPct": {
-            "current": 0.43,
-            "baseline": 0.5433333333333333,
-            "games": 3,
-            "delta": -0.11333333333333334
-          },
-          "routes": {
-            "current": null,
-            "baseline": 23,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": -0.6666666666666666
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 1,
-            "games": 3,
-            "delta": -1
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.4944561611228273
-      },
-      {
-        "id": "00-0035700",
-        "name": "Josh Jacobs",
-        "team": "GB",
-        "pos": "RB",
-        "games": 2,
-        "weeks": [
-          14,
-          13
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.0625,
-            "baseline": 0.11182266009852217,
-            "games": 2,
-            "delta": -0.04932266009852217
-          },
-          "carryShare": {
-            "current": 0.5641025641025641,
-            "baseline": 0.7115384615384615,
-            "games": 2,
-            "delta": -0.14743589743589736
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.61,
-            "games": 2,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 10.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 2.5,
-            "games": 2,
-            "delta": null
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "carryShare",
-        "tds": 1,
-        "magnitude": 1.4743589743589736
-      },
-      {
-        "id": "00-0033280",
-        "name": "Christian McCaffrey",
-        "team": "SF",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.21212121212121213,
-            "baseline": 0.18733365400032068,
-            "games": 3,
-            "delta": 0.02478755812089145
-          },
-          "carryShare": {
-            "current": 0.42857142857142855,
-            "baseline": 0.5123456790123456,
-            "games": 3,
-            "delta": -0.08377425044091708
-          },
-          "snapPct": {
-            "current": 0.65,
-            "baseline": 0.7966666666666667,
-            "games": 3,
-            "delta": -0.14666666666666672
-          },
-          "routes": {
-            "current": null,
-            "baseline": 26,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 1.6666666666666667,
-            "games": 3,
-            "delta": -1.6666666666666667
-          },
-          "rzRu": {
-            "current": 1,
-            "baseline": 2.6666666666666665,
-            "games": 3,
-            "delta": -1.6666666666666665
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 1,
-        "magnitude": 1.4666666666666672
-      },
-      {
-        "id": "00-0036275",
-        "name": "D'Andre Swift",
-        "team": "CHI",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          13,
-          12,
-          11
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.125,
-            "baseline": 0.10384634522565557,
-            "games": 3,
-            "delta": 0.02115365477434443
-          },
-          "carryShare": {
-            "current": 0.391304347826087,
-            "baseline": 0.4044612794612794,
-            "games": 3,
-            "delta": -0.013156931635192437
-          },
-          "snapPct": {
-            "current": 0.62,
-            "baseline": 0.47333333333333333,
-            "games": 3,
-            "delta": 0.14666666666666667
-          },
-          "routes": {
-            "current": null,
-            "baseline": 16.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": -0.6666666666666666
-          },
-          "rzRu": {
-            "current": 1,
-            "baseline": 1,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 1,
-        "magnitude": 1.4666666666666666
-      },
-      {
-        "id": "00-0034827",
-        "name": "DJ Moore",
-        "team": "BUF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.2962962962962963,
-            "baseline": 0.23457152166829584,
-            "games": 3,
-            "delta": 0.06172477462800044
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.011904761904761904,
-            "games": 3,
-            "delta": -0.011904761904761904
-          },
-          "snapPct": {
-            "current": 0.56,
-            "baseline": 0.7033333333333335,
-            "games": 3,
-            "delta": -0.14333333333333342
-          },
-          "routes": {
-            "current": null,
-            "baseline": 26.666666666666668,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 1,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 2,
-        "magnitude": 1.4333333333333342
-      },
-      {
-        "id": "00-0040177",
-        "name": "Jordan James",
-        "team": "SF",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "carryShare": {
-            "current": 0.14285714285714285,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0.14285714285714285
-          },
-          "snapPct": {
-            "current": 0.1,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0.1
-          },
-          "routes": {
             "current": null,
             "baseline": null,
             "games": 0,
             "delta": null
           },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "carryShare",
-        "tds": 0,
-        "magnitude": 1.4285714285714284
-      },
-      {
-        "id": "00-0040236",
-        "name": "Kyle Monangai",
-        "team": "CHI",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.03125,
-            "baseline": 0.05563127527145518,
-            "games": 3,
-            "delta": -0.02438127527145518
-          },
-          "carryShare": {
-            "current": 0.391304347826087,
-            "baseline": 0.4850657108721625,
-            "games": 3,
-            "delta": -0.09376136304607552
-          },
-          "snapPct": {
-            "current": 0.38,
-            "baseline": 0.52,
-            "games": 3,
-            "delta": -0.14
-          },
-          "routes": {
+          "epa": {
             "current": null,
-            "baseline": 11,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 1,
-            "baseline": 2.6666666666666665,
-            "games": 3,
-            "delta": -1.6666666666666665
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 1,
-        "magnitude": 1.4000000000000001
-      },
-      {
-        "id": "00-0037248",
-        "name": "James Cook",
-        "team": "BUF",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0,
-            "baseline": 0.068475073313783,
-            "games": 3,
-            "delta": -0.068475073313783
-          },
-          "carryShare": {
-            "current": 0.6896551724137931,
-            "baseline": 0.6070363744782349,
-            "games": 3,
-            "delta": 0.08261879793555826
-          },
-          "snapPct": {
-            "current": 0.64,
-            "baseline": 0.6266666666666666,
-            "games": 3,
-            "delta": 0.01333333333333342
-          },
-          "routes": {
+          "dbEpa": {
             "current": null,
-            "baseline": 11.333333333333334,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": -0.6666666666666666
-          },
-          "rzRu": {
-            "current": 3,
-            "baseline": 4.666666666666667,
-            "games": 3,
-            "delta": -1.666666666666667
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.36950146627566
-      },
-      {
-        "id": "00-0040172",
-        "name": "Jordan Watkins",
-        "team": "SF",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          11
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.030303030303030304,
-            "baseline": 0.04312354312354313,
-            "games": 3,
-            "delta": -0.012820512820512824
-          },
-          "carryShare": {
-            "current": 0.02857142857142857,
-            "baseline": 0.012345679012345678,
-            "games": 3,
-            "delta": 0.016225749559082892
-          },
-          "snapPct": {
-            "current": 0.31,
-            "baseline": 0.43999999999999995,
-            "games": 3,
-            "delta": -0.12999999999999995
-          },
-          "routes": {
+          "rushEpa": {
             "current": null,
-            "baseline": 12.5,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": 0.6666666666666667
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": -0.3333333333333333
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "Two games",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 1.2999999999999994
-      },
-      {
-        "id": "00-0039793",
-        "name": "AJ Barner",
-        "team": "SEA",
-        "pos": "TE",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.10714285714285714,
-            "baseline": 0.16970310391363022,
-            "games": 3,
-            "delta": -0.06256024677077308
-          },
-          "carryShare": {
-            "current": 0.037037037037037035,
-            "baseline": 0.024390243902439022,
-            "games": 3,
-            "delta": 0.012646793134598013
-          },
-          "snapPct": {
-            "current": 0.95,
-            "baseline": 0.8833333333333333,
-            "games": 3,
-            "delta": 0.06666666666666665
-          },
-          "routes": {
-            "current": null,
-            "baseline": 18.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": -0.3333333333333333
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 1,
-            "games": 3,
-            "delta": -1
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "Two games",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.2512049354154615
-      },
-      {
-        "id": "00-0040667",
-        "name": "Matthew Golden",
-        "team": "GB",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.15625,
-            "baseline": 0.21806239737274222,
-            "games": 3,
-            "delta": -0.06181239737274222
-          },
-          "carryShare": {
-            "current": 0.02564102564102564,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0.02564102564102564
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.7999999999999999,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 28,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
+            "baseline": null,
+            "games": 0,
             "delta": null
           }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.2362479474548442
-      },
-      {
-        "id": "00-0032464",
-        "name": "Kalif Raymond",
-        "team": "CHI",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.1875,
-            "baseline": 0.1853050747353596,
-            "games": 3,
-            "delta": 0.002194925264640407
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.01075268817204301,
-            "games": 3,
-            "delta": -0.01075268817204301
-          },
-          "snapPct": {
-            "current": 0.62,
-            "baseline": 0.49666666666666665,
-            "games": 3,
-            "delta": 0.12333333333333335
-          },
-          "routes": {
-            "current": null,
-            "baseline": 20.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 1.2333333333333334
-      },
-      {
-        "id": "00-0041051",
-        "name": "Zavion Thomas",
-        "team": "CHI",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          13,
-          12,
-          11
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.03125,
-            "baseline": 0.08210180623973727,
-            "games": 3,
-            "delta": -0.05085180623973727
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.010101010101010102,
-            "games": 3,
-            "delta": -0.010101010101010102
-          },
-          "snapPct": {
-            "current": 0.39,
-            "baseline": 0.26666666666666666,
-            "games": 3,
-            "delta": 0.12333333333333335
-          },
-          "routes": {
-            "current": null,
-            "baseline": 10,
-            "games": 2,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0,
-            "games": 3,
-            "delta": 1
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "Two games",
-        "driver": "snapPct",
-        "tds": 0,
-        "magnitude": 1.2333333333333334
-      },
-      {
-        "id": "00-0038543",
-        "name": "Jaxon Smith-Njigba",
-        "team": "SEA",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.2857142857142857,
-            "baseline": 0.3459289248762933,
-            "games": 3,
-            "delta": -0.06021463916200759
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "snapPct": {
-            "current": 0.83,
-            "baseline": 0.7799999999999999,
-            "games": 3,
-            "delta": 0.050000000000000044
-          },
-          "routes": {
-            "current": null,
-            "baseline": 23,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 3,
-            "baseline": 1,
-            "games": 3,
-            "delta": 2
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Decreased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 1.2042927832401518
-      },
-      {
-        "id": "00-0041529",
-        "name": "Kevin Coleman Jr.",
-        "team": "MIA",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.16666666666666666,
-            "baseline": 0.11099962839093273,
-            "games": 3,
-            "delta": 0.055667038275733924
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.04285714285714285,
-            "games": 3,
-            "delta": -0.04285714285714285
-          },
-          "snapPct": {
-            "current": null,
-            "baseline": 0.5299999999999999,
-            "games": 3,
-            "delta": null
-          },
-          "routes": {
-            "current": null,
-            "baseline": 21.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": null,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": null
-          },
-          "rzRu": {
-            "current": null,
-            "baseline": 0,
-            "games": 3,
-            "delta": null
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 1.1133407655146783
-      },
-      {
-        "id": "00-0040735",
-        "name": "Luther Burden III",
-        "team": "CHI",
-        "pos": "WR",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.25,
-            "baseline": 0.19445958838762437,
-            "games": 3,
-            "delta": 0.055540411612375634
-          },
-          "carryShare": {
-            "current": 0,
-            "baseline": 0.013888888888888888,
-            "games": 3,
-            "delta": -0.013888888888888888
-          },
-          "snapPct": {
-            "current": 0.63,
-            "baseline": 0.6966666666666667,
-            "games": 3,
-            "delta": -0.06666666666666665
-          },
-          "routes": {
-            "current": null,
-            "baseline": 30.333333333333332,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 1,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": 0.6666666666666667
-          },
-          "rzRu": {
-            "current": 0,
-            "baseline": 0.3333333333333333,
-            "games": 3,
-            "delta": -0.3333333333333333
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 1,
-        "magnitude": 1.1108082322475126
-      },
-      {
-        "id": "00-0039746",
-        "name": "Will Shipley",
-        "team": "PHI",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.07692307692307693,
-            "baseline": 0.02393162393162393,
-            "games": 3,
-            "delta": 0.052991452991453
-          },
-          "carryShare": {
-            "current": 0.19230769230769232,
-            "baseline": 0.26851851851851855,
-            "games": 3,
-            "delta": -0.07621082621082623
-          },
-          "snapPct": {
-            "current": 0.52,
-            "baseline": 0.5133333333333333,
-            "games": 3,
-            "delta": 0.00666666666666671
-          },
-          "routes": {
-            "current": null,
-            "baseline": 15.333333333333334,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 1,
-            "baseline": 1,
-            "games": 3,
-            "delta": 0
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.0598290598290598
-      },
-      {
-        "id": "00-0034844",
-        "name": "Saquon Barkley",
-        "team": "PHI",
-        "pos": "RB",
-        "games": 3,
-        "weeks": [
-          14,
-          13,
-          12
-        ],
-        "metrics": {
-          "targetShare": {
-            "current": 0.07692307692307693,
-            "baseline": 0.025641025641025644,
-            "games": 3,
-            "delta": 0.05128205128205128
-          },
-          "carryShare": {
-            "current": 0.4230769230769231,
-            "baseline": 0.4953703703703704,
-            "games": 3,
-            "delta": -0.07229344729344733
-          },
-          "snapPct": {
-            "current": 0.32,
-            "baseline": 0.37999999999999995,
-            "games": 3,
-            "delta": -0.05999999999999994
-          },
-          "routes": {
-            "current": null,
-            "baseline": 5,
-            "games": 3,
-            "delta": null
-          },
-          "rzTg": {
-            "current": 0,
-            "baseline": 0,
-            "games": 3,
-            "delta": 0
-          },
-          "rzRu": {
-            "current": 2,
-            "baseline": 0.6666666666666666,
-            "games": 3,
-            "delta": 1.3333333333333335
-          }
-        },
-        "direction": "Increased",
-        "pattern": "This week",
-        "driver": "targetShare",
-        "tds": 0,
-        "magnitude": 1.0256410256410255
+        }
       }
     ],
+    "players": [],
     "lookbackGames": 3,
     "minimumGames": 2
   },
-  "checkedAt": "2026-12-20T21:01:19.822Z",
-  "publishedAt": "2026-12-20T21:01:20.474Z"
+  "checkedAt": "2026-12-20T21:01:35.060Z",
+  "publishedAt": "2026-12-20T21:01:35.683Z"
 }
