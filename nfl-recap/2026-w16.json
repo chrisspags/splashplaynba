@@ -3,7 +3,7 @@
   "builderVersion": "nfl-recap-core-v3",
   "season": 2026,
   "week": 16,
-  "builtAt": "2027-01-01T22:32:04.771Z",
+  "builtAt": "2027-01-01T23:01:55.642Z",
   "games": [
     {
       "id": "401873140",
@@ -4517,22 +4517,6 @@
             "recEpaPerTarget": 0.43,
             "rushEpaPerCarry": null
           },
-          "ngs": {
-            "receiving": {
-              "avg_cushion": 5.36125,
-              "avg_separation": 2.30600238302926,
-              "avg_intended_air_yards": 20.48125,
-              "percent_share_of_intended_air_yards": 45.768156424581,
-              "receptions": 4,
-              "targets": 8,
-              "catch_percentage": 50,
-              "yards": 57,
-              "rec_touchdowns": 0,
-              "avg_yac": 2.91,
-              "avg_expected_yac": 2.09520052117125,
-              "avg_yac_above_expectation": 0.81479947882875
-            }
-          },
           "pfr": {
             "pass": {
               "passing_drops": 0,
@@ -4562,6 +4546,22 @@
               "receiving_int": 1,
               "receiving_rat": 33.9,
               "via": "name"
+            }
+          },
+          "ngs": {
+            "receiving": {
+              "avg_cushion": 5.36125,
+              "avg_separation": 2.30600238302926,
+              "avg_intended_air_yards": 20.48125,
+              "percent_share_of_intended_air_yards": 45.768156424581,
+              "receptions": 4,
+              "targets": 8,
+              "catch_percentage": 50,
+              "yards": 57,
+              "rec_touchdowns": 0,
+              "avg_yac": 2.91,
+              "avg_expected_yac": 2.09520052117125,
+              "avg_yac_above_expectation": 0.81479947882875
             }
           }
         },
@@ -66568,59 +66568,57 @@
         "group": "passing",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
         "qualifiedSubset": true,
-        "status": "retained",
+        "status": "loaded",
         "rows": 31,
         "matched": 31,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 31
+        "noId": 0
       },
       "ngs_receiving": {
         "provider": "ngs",
         "group": "receiving",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.csv.gz",
         "qualifiedSubset": true,
-        "status": "loaded",
+        "status": "retained",
         "rows": 72,
         "matched": 72,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0
+        "noId": 0,
+        "retainedPlayers": 72
       },
       "ngs_rushing": {
         "provider": "ngs",
         "group": "rushing",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
         "qualifiedSubset": true,
-        "status": "retained",
+        "status": "loaded",
         "rows": 38,
         "matched": 38,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 38
+        "noId": 0
       },
       "pfr_pass": {
         "provider": "pfr",
         "group": "pass",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.csv",
         "qualifiedSubset": false,
-        "status": "retained",
+        "status": "loaded",
         "rows": 39,
         "matched": 39,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 39
+        "noId": 0
       },
       "pfr_rec": {
         "provider": "pfr",
@@ -66657,42 +66655,59 @@
         "group": "def",
         "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
         "qualifiedSubset": false,
-        "status": "retained",
+        "status": "loaded",
         "rows": 466,
         "matched": 466,
         "unmatched": 0,
         "ambiguous": 0,
         "conflicts": 0,
         "collisions": 0,
-        "noId": 0,
-        "retainedPlayers": 466
+        "noId": 0
       }
     }
   },
   "sources": [
     {
-      "name": "stats",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
-      "checkedAt": "2027-01-01T22:31:53.855Z",
-      "durationMs": 817
-    },
-    {
-      "name": "ngs_receiving",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.csv.gz",
-      "checkedAt": "2027-01-01T22:31:54.786Z",
-      "durationMs": 1179
+      "name": "ngs_rushing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz",
+      "checkedAt": "2027-01-01T23:01:44.187Z",
+      "durationMs": 211
     },
     {
       "name": "snaps",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv.gz",
-      "checkedAt": "2027-01-01T22:31:54.927Z",
-      "durationMs": 1315
+      "checkedAt": "2027-01-01T23:01:44.282Z",
+      "durationMs": 358
+    },
+    {
+      "name": "pfr_pass",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_pass_2026.csv",
+      "checkedAt": "2027-01-01T23:01:44.391Z",
+      "durationMs": 358
+    },
+    {
+      "name": "stats",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv.gz",
+      "checkedAt": "2027-01-01T23:01:44.465Z",
+      "durationMs": 1134
+    },
+    {
+      "name": "pfr_def",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_def_2026.csv",
+      "checkedAt": "2027-01-01T23:01:45.222Z",
+      "durationMs": 1373
+    },
+    {
+      "name": "ngs_passing",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz",
+      "checkedAt": "2027-01-01T23:01:45.444Z",
+      "durationMs": 1522
     },
     {
       "name": "pbp",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "checkedAt": "2027-01-01T22:32:04.455Z",
-      "durationMs": 10746
+      "checkedAt": "2027-01-01T23:01:55.350Z",
+      "durationMs": 11321
     }
   ],
   "sourceErrors": [
@@ -66701,15 +66716,7 @@
       "message": "The operation was aborted due to timeout"
     },
     {
-      "source": "ngs_passing",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "source": "ngs_rushing",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "source": "pfr_pass",
+      "source": "ngs_receiving",
       "message": "The operation was aborted due to timeout"
     },
     {
@@ -66718,10 +66725,6 @@
     },
     {
       "source": "pfr_rush",
-      "message": "The operation was aborted due to timeout"
-    },
-    {
-      "source": "pfr_def",
       "message": "The operation was aborted due to timeout"
     }
   ],
@@ -79153,6 +79156,6 @@
     "lookbackGames": 3,
     "minimumGames": 2
   },
-  "checkedAt": "2027-01-01T22:32:20.596Z",
-  "publishedAt": "2027-01-01T22:32:21.735Z"
+  "checkedAt": "2027-01-01T23:02:10.663Z",
+  "publishedAt": "2027-01-01T23:02:11.845Z"
 }
